@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mindly - A mentorship and study group platform connecting students with peers and mentors for collaborative learning.">
+    <title>Mindly - Learn, Grow, Shine</title>
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav id="mainNav" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <a class="logo" data-page="home" role="button" tabindex="0" aria-label="Mindly Home">
+                <i class="fas fa-graduation-cap" aria-hidden="true"></i>
+                <span>Mindly</span>
+            </a>
+
+            <ul class="nav-menu" id="navMenu" role="menubar">
+                <li role="none"><a href="#home" class="nav-link active" data-page="home" role="menuitem" aria-current="page">Home</a></li>
+                <li role="none"><a href="#about" class="nav-link" data-page="about" role="menuitem">About</a></li>
+                <li role="none"><a href="#videos" class="nav-link" data-page="videos" role="menuitem">Videos</a></li>
+                <li role="none"><a href="#library" class="nav-link" data-page="library" role="menuitem">Library</a></li>
+                <li role="none"><a href="#mentorship" class="nav-link" data-page="mentorship" role="menuitem">Mentorship</a></li>
+                <li role="none"><a href="#study-groups" class="nav-link" data-page="study-groups" role="menuitem">Study Groups</a></li>
+                <li role="none"><a href="#contact" class="nav-link" data-page="contact" role="menuitem">Contact</a></li>
+            </ul>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navMenu">
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Home Page -->
+    <main id="home" class="page active">
+        <section class="hero">
+            <div class="hero-content">
+                <h1><i class="fas fa-book-reader"></i> Mindly - Learn. Grow. Shine.</h1>
+                <p>Connect with mentors and study groups. Collaborate, learn together, and achieve your academic goals through guided mentorship and peer support.</p>
+
+                <div class="search-box">
+                    <i class="fas fa-search search-icon"></i>
+                    <input type="search" class="search-input" id="searchInput" placeholder="Search mentors, study groups, or topics...">
+                    <button class="search-btn" aria-label="Search"><i class="fas fa-arrow-right"></i></button>
+                </div>
+
+                <div class="hero-buttons">
+                    <a class="btn btn-primary" data-page="mentorship">
+                        <i class="fas fa-users"></i> Find Mentors
+                    </a>
+                    <a class="btn btn-secondary" data-page="study-groups">
+                        <i class="fas fa-user-friends"></i> Join Study Groups
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <div class="container">
+            <h2 class="section-title">Start Learning Today</h2>
+            <p class="section-subtitle">
+                Connect with mentors, join study groups, and access quality educational resources — all in one platform.
+            </p>
+
+            <div class="grid quick-links">
+                <a href="#mentorship" class="feature-card card" data-page="mentorship" role="button" aria-label="Explore mentorship program">
+                    <div class="feature-icon">
+                        <i class="fas fa-user-graduate" aria-hidden="true"></i>
+                    </div>
+                    <h3>Find a Mentor</h3>
+                    <p>Connect with experienced mentors who can guide you through your learning journey with personalized support.</p>
+                    <span class="feature-link">Explore Mentors <i class="fas fa-arrow-right"></i></span>
+                </a>
+
+                <a href="#study-groups" class="feature-card card" data-page="study-groups" role="button" aria-label="Join study groups">
+                    <div class="feature-icon">
+                        <i class="fas fa-users" aria-hidden="true"></i>
+                    </div>
+                    <h3>Join Study Groups</h3>
+                    <p>Collaborate with peers, share knowledge, and learn together in focused study groups.</p>
+                    <span class="feature-link">Browse Groups <i class="fas fa-arrow-right"></i></span>
+                </a>
+
+                <a href="#videos" class="feature-card card" data-page="videos" role="button" aria-label="Access video resources">
+                    <div class="feature-icon">
+                        <i class="fas fa-video" aria-hidden="true"></i>
+                    </div>
+                    <h3>Video Library</h3>
+                    <p>Access curated educational videos and study materials covering all subjects and topics.</p>
+                    <span class="feature-link">Watch Now <i class="fas fa-arrow-right"></i></span>
+                </a>
+
+                <a href="#library" class="feature-card card" data-page="library" role="button" aria-label="Browse digital library">
+                    <div class="feature-icon">
+                        <i class="fas fa-book" aria-hidden="true"></i>
+                    </div>
+                    <h3>Digital Library</h3>
+                    <p>Download study materials, notes, and comprehensive guides for offline learning.</p>
+                    <span class="feature-link">View Resources <i class="fas fa-arrow-right"></i></span>
+                </a>
+            </div>
+
+            <!-- Why Choose Mindly Section -->
+            <div class="why-mindly">
+                <h2 class="section-title">Why Choose Mindly?</h2>
+                <div class="benefits-grid">
+                    <div class="benefit-card">
+                        <div class="benefit-icon"><i class="fas fa-chalkboard-teacher" aria-hidden="true"></i></div>
+                        <h4>Expert Mentors</h4>
+                        <p>Learn from experienced educators and professionals dedicated to your success.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon"><i class="fas fa-globe" aria-hidden="true"></i></div>
+                        <h4>Learn Anywhere</h4>
+                        <p>Access resources online or join local study groups in your community.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon"><i class="fas fa-chart-line" aria-hidden="true"></i></div>
+                        <h4>Track Progress</h4>
+                        <p>Monitor your learning journey and celebrate achievements along the way.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon"><i class="fas fa-heart" aria-hidden="true"></i></div>
+                        <h4>Free & Accessible</h4>
+                        <p>Quality education for everyone, completely free with no hidden costs.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon"><i class="fas fa-comments" aria-hidden="true"></i></div>
+                        <h4>Community Support</h4>
+                        <p>Join a thriving community of learners helping each other succeed.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon"><i class="fas fa-mobile-alt" aria-hidden="true"></i></div>
+                        <h4>Mobile Friendly</h4>
+                        <p>Study on any device with our optimized, responsive platform.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mentorship Section -->
+            <section class="service-section mentorship-section">
+                <div class="service-header">
+                    <div class="service-badge">
+                        <i class="fas fa-award" aria-hidden="true"></i>
+                        <span>Mentorship Program</span>
+                    </div>
+                    <h2 class="section-title">Connect with Expert Mentors</h2>
+                    <p class="section-subtitle">
+                        Get personalized guidance from experienced educators who are passionate about helping you achieve your academic goals.
+                    </p>
+                </div>
+
+                <div class="service-content">
+                    <div class="service-features">
+                        <div class="service-feature-item">
+                            <div class="service-feature-icon"><i class="fas fa-user-tie" aria-hidden="true"></i></div>
+                            <div>
+                                <h4>One-on-One Sessions</h4>
+                                <p>Get personalized attention with dedicated mentoring sessions tailored to your needs.</p>
+                            </div>
+                        </div>
+                        <div class="service-feature-item">
+                            <div class="service-feature-icon"><i class="fas fa-calendar-alt" aria-hidden="true"></i></div>
+                            <div>
+                                <h4>Flexible Scheduling</h4>
+                                <p>Book sessions at times that work best for you, online or in-person.</p>
+                            </div>
+                        </div>
+                        <div class="service-feature-item">
+                            <div class="service-feature-icon"><i class="fas fa-tasks" aria-hidden="true"></i></div>
+                            <div>
+                                <h4>Goal Tracking</h4>
+                                <p>Set academic goals and track your progress with mentor support.</p>
+                            </div>
+                        </div>
+                        <div class="service-feature-item">
+                            <div class="service-feature-icon"><i class="fas fa-graduation-cap" aria-hidden="true"></i></div>
+                            <div>
+                                <h4>Exam Preparation</h4>
+                                <p>Specialized guidance for board exams, JEE, NEET, and other competitive tests.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-cta-card card">
+                        <div class="service-cta-icon">
+                            <i class="fas fa-user-graduate" aria-hidden="true"></i>
+                        </div>
+                        <h3>Ready to Find Your Mentor?</h3>
+                        <p>Browse our pool of 50+ experienced mentors across all subjects.</p>
+                        <a href="#mentorship" class="btn btn-primary" data-page="mentorship">
+                            <i class="fas fa-search"></i> Browse Mentors
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Study Groups Section -->
+            <section class="service-section study-groups-section">
+                <div class="service-header">
+                    <div class="service-badge">
+                        <i class="fas fa-users" aria-hidden="true"></i>
+                        <span>Study Groups</span>
+                    </div>
+                    <h2 class="section-title">Learn Together, Succeed Together</h2>
+                    <p class="section-subtitle">
+                        Join collaborative study groups and connect with peers who share your academic goals and interests.
+                    </p>
+                </div>
+
+                <div class="service-content">
+                    <div class="service-features">
+                        <div class="service-feature-item">
+                            <div class="service-feature-icon"><i class="fas fa-users-cog" aria-hidden="true"></i></div>
+                            <div>
+                                <h4>Collaborative Learning</h4>
+                                <p>Study together with peers and share knowledge in a supportive environment.</p>
+                            </div>
+                        </div>
+                        <div class="service-feature-item">
+                            <div class="service-feature-icon"><i class="fas fa-map-marker-alt" aria-hidden="true"></i></div>
+                            <div>
+                                <h4>Online & Offline</h4>
+                                <p>Choose groups that meet virtually or join local groups in your area.</p>
+                            </div>
+                        </div>
+                        <div class="service-feature-item">
+                            <div class="service-feature-icon"><i class="fas fa-brain" aria-hidden="true"></i></div>
+                            <div>
+                                <h4>Subject-Specific</h4>
+                                <p>Find groups focused on Math, Science, Languages, or exam preparation.</p>
+                            </div>
+                        </div>
+                        <div class="service-feature-item">
+                            <div class="service-feature-icon"><i class="fas fa-plus-circle" aria-hidden="true"></i></div>
+                            <div>
+                                <h4>Create Your Own</h4>
+                                <p>Start a new study group and invite friends or classmates to join.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-cta-card card">
+                        <div class="service-cta-icon">
+                            <i class="fas fa-users" aria-hidden="true"></i>
+                        </div>
+                        <h3>Join a Study Group Today</h3>
+                        <p>Connect with 500+ students in 100+ active study groups.</p>
+                        <a href="#study-groups" class="btn" data-page="study-groups">
+                            <i class="fas fa-sign-in-alt"></i> Explore Groups
+                        </a>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- About Page -->
+    <main id="about" class="page">
+        <div class="container">
+            <h1 class="section-title">About Mindly</h1>
+            <p class="section-subtitle">
+                Empowering students through collaborative learning, expert mentorship, and quality educational resources.
+            </p>
+
+            <div class="card about-intro-card">
+                <div style="text-align: center; margin-bottom: 2rem;">
+                    <i class="fas fa-graduation-cap" style="font-size: 4rem; color: var(--primary); margin-bottom: 1rem;"></i>
+                </div>
+                <p>
+                    Mindly is a collaborative learning platform that connects students with mentors and study groups. We believe that learning is more effective when done together, with guidance from those who've walked the path before.
+                </p>
+
+                <div class="stats-grid">
+                    <div>
+                        <h3 class="stat-primary">500+</h3>
+                        <p>Active Students</p>
+                    </div>
+                    <div>
+                        <h3 class="stat-secondary">50+</h3>
+                        <p>Expert Mentors</p>
+                    </div>
+                    <div>
+                        <h3 class="stat-accent">100+</h3>
+                        <p>Study Groups</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mission & Vision -->
+            <div class="mission-vision-grid">
+                <div class="card">
+                    <i class="fas fa-bullseye icon-primary"></i>
+                    <h3>Our Mission</h3>
+                    <p>
+                        To create a supportive learning community where students can connect with mentors, form study groups, and achieve their academic goals through collaboration and peer support.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <i class="fas fa-eye icon-secondary"></i>
+                    <h3>Our Vision</h3>
+                    <p>
+                        To be the leading platform for collaborative learning, where every student has access to mentorship and a community of peers dedicated to mutual growth and success.
+                    </p>
+                </div>
+            </div>
+
+            <!-- What We Offer -->
+            <h2 class="section-title">What We Offer</h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <i class="fas fa-user-tie"></i>
+                    <h4>1-on-1 Mentorship</h4>
+                    <p>Get personalized guidance from experienced mentors in your field.</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-users-cog"></i>
+                    <h4>Peer Study Groups</h4>
+                    <p>Join or create study groups with students sharing your goals.</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-video"></i>
+                    <h4>Video Tutorials</h4>
+                    <p>Access comprehensive video lessons on various subjects.</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-book-open"></i>
+                    <h4>Study Materials</h4>
+                    <p>Download notes, guides, and resources for all subjects.</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-certificate"></i>
+                    <h4>Exam Preparation</h4>
+                    <p>Specialized resources for competitive and board exams.</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-question-circle"></i>
+                    <h4>24/7 Support</h4>
+                    <p>Get help whenever you need it from our community.</p>
+                </div>
+            </div>
+
+            <!-- Call to Action -->
+            <div class="card about-cta-card">
+                <h2>Ready to Start Your Learning Journey?</h2>
+                <p>Join thousands of students learning, growing, and succeeding together.</p>
+                <div class="btn-container">
+                    <a href="#mentorship" class="btn btn-primary" data-page="mentorship">
+                        <i class="fas fa-user-graduate"></i> Find a Mentor
+                    </a>
+                    <a href="#study-groups" class="btn btn-secondary" data-page="study-groups">
+                        <i class="fas fa-users"></i> Join Study Groups
+                    </a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Videos Page -->
+    <main id="videos" class="page">
+        <div class="container">
+            <h1 class="section-title">Educational Videos</h1>
+
+            <div class="filter-section card">
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">All Videos</button>
+                    <button class="filter-btn" data-filter="math">Mathematics</button>
+                    <button class="filter-btn" data-filter="science">Science</button>
+                    <button class="filter-btn" data-filter="english">English</button>
+                    <button class="filter-btn" data-filter="gk">General Knowledge</button>
+                </div>
+            </div>
+
+            <div class="grid" id="videoGrid">
+                <div class="video-card card" data-category="math">
+                    <div class="video-thumbnail" data-video="https://www.youtube-nocookie.com/embed/1WPDgDgncNg">
+                        <div class="video-placeholder"><i class="fas fa-play-circle"></i></div>
+                    </div>
+                    <div class="video-info">
+                        <span class="video-category">Mathematics</span>
+                        <h3 class="video-title">Introduction to Algebra</h3>
+                        <p class="video-description">Learn the basics of algebraic expressions and equations for Class 8-10.</p>
+                    </div>
+                </div>
+                <div class="video-card card" data-category="math">
+                    <div class="video-thumbnail" data-video="https://www.youtube-nocookie.com/embed/sxnX5_LbBDU">
+                         <div class="video-placeholder"><i class="fas fa-play-circle"></i></div>
+                    </div>
+                    <div class="video-info">
+                        <span class="video-category">Mathematics</span>
+                        <h3 class="video-title">Geometry Fundamentals</h3>
+                        <p class="video-description">Understanding shapes, angles, and geometric principles.</p>
+                    </div>
+                </div>
+                <div class="video-card card" data-category="science">
+                    <div class="video-thumbnail" data-video="https://www.youtube-nocookie.com/embed/Qw4vFdRB6LI">
+                         <div class="video-placeholder"><i class="fas fa-play-circle"></i></div>
+                    </div>
+                    <div class="video-info">
+                        <span class="video-category">Science</span>
+                        <h3 class="video-title">Photosynthesis Explained</h3>
+                        <p class="video-description">How plants make their own food - Biology for Class 6-8.</p>
+                    </div>
+                </div>
+                <div class="video-card card" data-category="science">
+                    <div class="video-thumbnail" data-video="https://www.youtube-nocookie.com/embed/pS-l0gLrMvs">
+                         <div class="video-placeholder"><i class="fas fa-play-circle"></i></div>
+                    </div>
+                    <div class="video-info">
+                        <span class="video-category">Science</span>
+                        <h3 class="video-title">Newton's Laws of Motion</h3>
+                        <p class="video-description">Understanding force, mass, and acceleration in Physics.</p>
+                    </div>
+                </div>
+                <div class="video-card card" data-category="english">
+                    <div class="video-thumbnail" data-video="https://www.youtube-nocookie.com/embed/EwIvN5dxW5g">
+                         <div class="video-placeholder"><i class="fas fa-play-circle"></i></div>
+                    </div>
+                    <div class="video-info">
+                        <span class="video-category">English</span>
+                        <h3 class="video-title">English Grammar Basics</h3>
+                        <p class="video-description">Learn parts of speech, tenses, and sentence structure.</p>
+                    </div>
+                </div>
+                <div class="video-card card" data-category="gk">
+                    <div class="video-thumbnail" data-video="https://www.youtube-nocookie.com/embed/ZnEPmSc4c7w">
+                         <div class="video-placeholder"><i class="fas fa-play-circle"></i></div>
+                    </div>
+                    <div class="video-info">
+                        <span class="video-category">General Knowledge</span>
+                        <h3 class="video-title">Indian History Overview</h3>
+                        <p class="video-description">Key events and personalities in Indian history.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Library Page -->
+    <main id="library" class="page">
+        <div class="container">
+            <h1 class="section-title">Digital Library</h1>
+            <div class="grid">
+                <div class="book-card card">
+                    <div class="card-content">
+                        <div class="book-icon"><i class="fas fa-file-pdf"></i></div>
+                        <h3 class="book-title">Class 10 Math Formula Sheet</h3>
+                        <div class="book-meta">
+                            <span class="book-tag">Mathematics</span>
+                            <span class="book-tag">Class 10</span>
+                            <span class="book-tag">2.5 MB</span>
+                        </div>
+                        <p class="file-size">Download time: ~30 seconds on 3G</p>
+                        <button class="btn btn-accent" data-download="math-formula-class10.pdf">
+                            <i class="fas fa-download"></i> Download PDF
+                        </button>
+                    </div>
+                </div>
+                <div class="book-card card">
+                    <div class="card-content">
+                        <div class="book-icon"><i class="fas fa-file-pdf"></i></div>
+                        <h3 class="book-title">Biology Notes - Human Body</h3>
+                        <div class="book-meta">
+                            <span class="book-tag">Science</span>
+                            <span class="book-tag">Class 9-10</span>
+                            <span class="book-tag">4.2 MB</span>
+                        </div>
+                        <p class="file-size">Download time: ~55 seconds on 3G</p>
+                        <button class="btn btn-accent" data-download="biology-human-body.pdf">
+                            <i class="fas fa-download"></i> Download PDF
+                        </button>
+                    </div>
+                </div>
+                <div class="book-card card">
+                    <div class="card-content">
+                        <div class="book-icon"><i class="fas fa-file-pdf"></i></div>
+                        <h3 class="book-title">English Grammar Guide</h3>
+                        <div class="book-meta">
+                            <span class="book-tag">English</span>
+                            <span class="book-tag">Class 6-10</span>
+                            <span class="book-tag">2.9 MB</span>
+                        </div>
+                        <p class="file-size">Download time: ~35 seconds on 3G</p>
+                        <button class="btn btn-accent" data-download="english-grammar.pdf">
+                            <i class="fas fa-download"></i> Download PDF
+                        </button>
+                    </div>
+                </div>
+                <div class="book-card card">
+                    <div class="card-content">
+                        <div class="book-icon"><i class="fas fa-file-pdf"></i></div>
+                        <h3 class="book-title">Indian History Timeline</h3>
+                        <div class="book-meta">
+                            <span class="book-tag">General Knowledge</span>
+                            <span class="book-tag">Class 8-12</span>
+                            <span class="book-tag">5.2 MB</span>
+                        </div>
+                        <p class="file-size">Download time: ~1 min on 3G</p>
+                        <button class="btn btn-accent" data-download="indian-history.pdf">
+                            <i class="fas fa-download"></i> Download PDF
+                        </button>
+                    </div>
+                </div>
+                <div class="book-card card">
+                    <div class="card-content">
+                        <div class="book-icon"><i class="fas fa-file-pdf"></i></div>
+                        <h3 class="book-title">Physics - Laws of Motion</h3>
+                        <div class="book-meta">
+                            <span class="book-tag">Science</span>
+                            <span class="book-tag">Class 9-11</span>
+                            <span class="book-tag">3.8 MB</span>
+                        </div>
+                        <p class="file-size">Download time: ~45 seconds on 3G</p>
+                        <button class="btn btn-accent" data-download="physics-motion.pdf">
+                            <i class="fas fa-download"></i> Download PDF
+                        </button>
+                    </div>
+                </div>
+                <div class="book-card card">
+                    <div class="card-content">
+                        <div class="book-icon"><i class="fas fa-file-pdf"></i></div>
+                        <h3 class="book-title">World Geography Atlas</h3>
+                        <div class="book-meta">
+                            <span class="book-tag">General Knowledge</span>
+                            <span class="book-tag">Class 6-10</span>
+                            <span class="book-tag">6.5 MB</span>
+                        </div>
+                        <p class="file-size">Download time: ~1 min 15 sec on 3G</p>
+                        <button class="btn btn-accent" data-download="world-geography.pdf">
+                            <i class="fas fa-download"></i> Download PDF
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- MENTORSHIP PAGE -->
+    <main id="mentorship" class="page">
+        <div class="container">
+            <h1 class="section-title">Mentorship Program</h1>
+            <p class="section-subtitle">Get personalized guidance from experienced mentors.</p>
+
+            <div class="card" style="margin-bottom: 2rem; padding: 2rem;">
+                <h2 style="margin-bottom: 1rem;"><i class="fas fa-info-circle"></i> About Our Mentorship Program</h2>
+                <p style="color: var(--gray);">Connect with experienced mentors who can guide you through your academic journey. Our mentors are volunteers passionate about helping students succeed.</p>
+            </div>
+
+            <h2 class="section-title" style="font-size: 2rem;">Meet Our Mentors</h2>
+            <div class="grid">
+                <div class="book-card card">
+                    <div class="card-content">
+                        <div class="book-icon"><i class="fas fa-user-circle"></i></div>
+                        <h3 class="book-title">Rajesh Kumar</h3>
+                        <div class="book-meta">
+                            <span class="book-tag">Mathematics</span>
+                            <span class="book-tag">Science</span>
+                        </div>
+                        <p>B.Tech graduate with 5 years of teaching experience. Specializes in Class 9-12 Math and Physics.</p>
+                        <button class="btn btn-accent mentor-contact"><i class="fas fa-envelope"></i> Contact Mentor</button>
+                    </div>
+                </div>
+                <div class="book-card card">
+                    <div class="card-content">
+                        <div class="book-icon"><i class="fas fa-user-circle"></i></div>
+                        <h3 class="book-title">Priya Sharma</h3>
+                        <div class="book-meta">
+                            <span class="book-tag">English</span>
+                            <span class="book-tag">Hindi</span>
+                        </div>
+                        <p>M.A. in English Literature. Helps students improve language skills and exam preparation.</p>
+                        <button class="btn btn-accent mentor-contact"><i class="fas fa-envelope"></i> Contact Mentor</button>
+                    </div>
+                </div>
+                <div class="book-card card">
+                    <div class="card-content">
+                        <div class="book-icon"><i class="fas fa-user-circle"></i></div>
+                        <h3 class="book-title">Amit Singh</h3>
+                        <div class="book-meta">
+                            <span class="book-tag">Science</span>
+                            <span class="book-tag">Biology</span>
+                        </div>
+                        <p>Medical student mentoring biology and chemistry for NEET/JEE aspirants.</p>
+                        <button class="btn btn-accent mentor-contact"><i class="fas fa-envelope"></i> Contact Mentor</button>
+                    </div>
+                </div>
+                <div class="book-card card">
+                    <div class="card-content">
+                        <div class="book-icon"><i class="fas fa-user-circle"></i></div>
+                        <h3 class="book-title">Neha Verma</h3>
+                        <div class="book-meta">
+                            <span class="book-tag">Career Guidance</span>
+                            <span class="book-tag">All Subjects</span>
+                        </div>
+                        <p>Education counselor helping students with career planning and study strategies.</p>
+                        <button class="btn btn-accent mentor-contact"><i class="fas fa-envelope"></i> Contact Mentor</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card" style="margin-top: 3rem; padding: 2rem;">
+                <h2 style="margin-bottom: 1rem;"><i class="fas fa-clipboard-list"></i> How to Get a Mentor</h2>
+                <ol style="margin-left: 1.5rem; line-height: 1.8; color: var(--gray);">
+                    <li>Browse available mentors above and find one matching your needs.</li>
+                    <li>Click "Contact Mentor" to send a mentorship request.</li>
+                    <li>Mentors will respond within 48 hours via email.</li>
+                    <li>Schedule regular sessions (online or offline) with your mentor.</li>
+                </ol>
+            </div>
+        </div>
+    </main>
+
+    <!-- STUDY GROUPS PAGE -->
+    <main id="study-groups" class="page">
+        <div class="container">
+            <h1 class="section-title">Study Groups</h1>
+            <p class="section-subtitle">Learn together with fellow students from your area.</p>
+
+            <div class="card" style="margin-bottom: 2rem; padding: 2rem;">
+                <h2 style="margin-bottom: 1rem;"><i class="fas fa-info-circle"></i> About Study Groups</h2>
+                <p style="color: var(--gray);">Join a study group to collaborate with peers, discuss topics, and prepare for exams together. Study groups meet regularly (online or at local venues) to help each other learn.</p>
+            </div>
+
+            <h2 class="section-title" style="font-size: 2rem;">Active Study Groups</h2>
+            <div class="grid">
+                <div class="book-card card">
+                    <div class="card-content">
+                        <div class="book-icon"><i class="fas fa-users"></i></div>
+                        <h3 class="book-title">Class 10 Math Wizards</h3>
+                        <div class="book-meta">
+                            <span class="book-tag">Mathematics</span>
+                            <span class="book-tag">Class 10</span>
+                            <span class="book-tag">8 Members</span>
+                        </div>
+                        <p><strong>Schedule:</strong> Every Saturday, 4-6 PM<br><strong>Location:</strong> Online (Google Meet)</p>
+                        <button class="btn btn-accent group-join"><i class="fas fa-sign-in-alt"></i> Join Group</button>
+                    </div>
+                </div>
+                <div class="book-card card">
+                    <div class="card-content">
+                        <div class="book-icon"><i class="fas fa-users"></i></div>
+                        <h3 class="book-title">Science Explorers</h3>
+                        <div class="book-meta">
+                            <span class="book-tag">Science</span>
+                            <span class="book-tag">Class 8-9</span>
+                            <span class="book-tag">12 Members</span>
+                        </div>
+                        <p><strong>Schedule:</strong> Tuesdays & Thursdays, 5-6 PM<br><strong>Location:</strong> Community Center, Nabha</p>
+                        <button class="btn btn-accent group-join"><i class="fas fa-sign-in-alt"></i> Join Group</button>
+                    </div>
+                </div>
+                <div class="book-card card">
+                    <div class="card-content">
+                        <div class="book-icon"><i class="fas fa-users"></i></div>
+                        <h3 class="book-title">English Conversation Club</h3>
+                        <div class="book-meta">
+                            <span class="book-tag">English</span>
+                            <span class="book-tag">All Classes</span>
+                            <span class="book-tag">15 Members</span>
+                        </div>
+                        <p><strong>Schedule:</strong> Every Sunday, 10 AM-12 PM<br><strong>Location:</strong> Online (WhatsApp Group)</p>
+                        <button class="btn btn-accent group-join"><i class="fas fa-sign-in-alt"></i> Join Group</button>
+                    </div>
+                </div>
+                <div class="book-card card">
+                    <div class="card-content">
+                        <div class="book-icon"><i class="fas fa-users"></i></div>
+                        <h3 class="book-title">Board Exam Prep 2026</h3>
+                        <div class="book-meta">
+                            <span class="book-tag">All Subjects</span>
+                            <span class="book-tag">Class 12</span>
+                            <span class="book-tag">20 Members</span>
+                        </div>
+                        <p><strong>Schedule:</strong> Daily, 6-8 PM<br><strong>Location:</strong> Online + Offline</p>
+                        <button class="btn btn-accent group-join"><i class="fas fa-sign-in-alt"></i> Join Group</button>
+                    </div>
+                </div>
+                <div class="book-card card">
+                    <div class="card-content">
+                        <div class="book-icon"><i class="fas fa-users"></i></div>
+                        <h3 class="book-title">JEE/NEET Aspirants</h3>
+                        <div class="book-meta">
+                            <span class="book-tag">Competitive Exams</span>
+                            <span class="book-tag">Class 11-12</span>
+                            <span class="book-tag">10 Members</span>
+                        </div>
+                        <p><strong>Schedule:</strong> Mon, Wed, Fri, 7-9 PM<br><strong>Location:</strong> Online (Zoom)</p>
+                        <button class="btn btn-accent group-join"><i class="fas fa-sign-in-alt"></i> Join Group</button>
+                    </div>
+                </div>
+                <div class="book-card card create-group-card">
+                    <div class="card-content">
+                        <div class="book-icon"><i class="fas fa-plus-circle"></i></div>
+                        <h3 class="book-title">Create Your Own Group</h3>
+                        <p>Don't see a group that fits? Start your own study group and invite others!</p>
+                        <button class="btn btn-accent group-create"><i class="fas fa-plus"></i> Create Group</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="card" style="margin-top: 3rem; padding: 2rem;">
+                <h2 style="margin-bottom: 2rem; text-align: center;"><i class="fas fa-star"></i> Benefits of Study Groups</h2>
+                <div class="features-grid" style="margin-bottom: 0;">
+                    <div class="feature-item">
+                        <i class="fas fa-comments"></i>
+                        <h4>Peer Learning</h4>
+                        <p>Learn from each other's perspectives.</p>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-brain"></i>
+                        <h4>Better Understanding</h4>
+                        <p>Clarify doubts through discussion.</p>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-calendar-check"></i>
+                        <h4>Stay Motivated</h4>
+                        <p>Regular meetings keep you on track.</p>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-trophy"></i>
+                        <h4>Exam Success</h4>
+                        <p>Collaborative preparation yields better results.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Contact Page -->
+    <main id="contact" class="page">
+        <div class="container">
+            <h1 class="section-title">Contact Us</h1>
+            <p class="section-subtitle">Have a question or feedback? We'd love to hear from you.</p>
+
+            <div class="contact-grid">
+                <div class="card contact-form-card">
+                    <h2 class="contact-form-title"><i class="fas fa-paper-plane"></i> Send us a Message</h2>
+                    <form id="contactForm" novalidate>
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                    </form>
+                </div>
+
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Nabha, Punjab, India</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>support@nabhalearn.org</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+91-XXXX-XXXXXX</p>
+                            <small>Monday - Saturday, 9 AM - 6 PM</small>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Support Hours</h4>
+                            <p>9:00 AM - 6:00 PM (IST)</p>
+                            <small>Monday through Saturday</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-brand">
+            <h2><i class="fas fa-graduation-cap"></i> Mindly</h2>
+            <p>Learn. Grow. Shine.</p>
+        </div>
+        <p>&copy; 2025 Mindly Platform. All rights reserved. Made with <i class="fas fa-heart" style="color: #ef4444;"></i></p>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
